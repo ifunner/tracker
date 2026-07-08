@@ -1,0 +1,14 @@
+{
+  "name": "tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-ready PWA showing the next GO Transit train departures for your saved trips.",
+  "scripts": {
+    "build": "node build-index.js \"GO-GTFS Files\" docs/data",
+    "serve": "python3 -m http.server 8099 --directory docs"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "UNLICENSED"
+}

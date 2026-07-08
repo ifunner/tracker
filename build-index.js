@@ -6,10 +6,11 @@
  *   node build-index.js ["GO-GTFS Files"] [docs/data]
  *
  * Output (in the out dir):
- *   index.json              { meta, dayTypes, lines, stations }
- *   trips-weekday.json      [ { id, line, dir, headsign, stops:[[stopId, depMin], ...] }, ... ]
- *   trips-saturday.json
- *   trips-sunday.json
+ *   index.json              { meta, variants, defaults, calendar, lines, stations }
+ *   trips-s1.json … sN.json [ { line, dir, headsign, stops:[[stopId, depMin], ...] }, ... ]
+ *                           one file per distinct schedule variant (summer weekday,
+ *                           Saturday, holiday, …); calendar maps each date to a variant.
+ *   bus.json                { busDepartures } — only when the feed includes buses.
  *
  * Times are minutes after midnight; GTFS times past 24h (e.g. 25:30) are preserved (1530).
  */
